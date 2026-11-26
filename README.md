@@ -16,6 +16,3 @@ Certified Energy Manager · Certified M&V Professional · MBA · B.E. Mechanical
 ## Currently
 - 🌱 Combining energy engineering with data science and automation
 - 🔭 Exploring how code can make industrial decarbonization faster and more measurable
-
-## Languages
-English · Hindi · Tamil · Telugu
